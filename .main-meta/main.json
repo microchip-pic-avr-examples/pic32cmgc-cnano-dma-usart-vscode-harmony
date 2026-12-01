@@ -1,0 +1,64 @@
+{
+    "metaDataVersion": "1.0.0",
+    "category": "com.microchip.ide.project",
+    "content": {
+        "metaDataVersion": "1.3.0",
+        "name": "com.microchip.mcu.vscode.project.pic32cmgc-cnano-dma-usart-vscode-harmony",
+        "version": "1.0.0",
+        "displayName": "Peripheral to Memory Data Transfer Using the Direct Memory Access Controller (DMAC) for PIC32CM GC Devices",
+        "projectName": "pic32cmgc-cnano-dma-usart-vscode-harmony",
+        "shortDescription": "This example project uses the PIC32CM GC00 Curiosity Nano board to show how to perform a data transfer from a memory location to a peripheral using the DMA. This program echoes every 10 characters entered in the terminal back to the user.",
+        "ide": [
+            {
+                "name": "MPLAB-VSCODE",
+                "semverRange": ">=1.2.8"
+            }
+        ],
+        "compiler": [
+            {
+                "name": "XC32",
+                "semverRange": "^6.00.0"
+            }
+        ],
+        "dfp": {
+            "name": "PIC32CM-GC00_DFP",
+            "semverRange": "^1.0.27"
+        },
+        "configurator": {
+            "name": "MCC",
+            "semverRange": ">=5.6.2"
+        },
+        "device": [
+            {
+                "metaDataVersion": "1.0.0",
+                "category": "com.microchip.portal.contentRef",
+                "content": {
+                    "metaDataVersion": "1.0.0",
+                    "category": "com.microchip.device",
+                    "name": "PIC32CM5112GC00048",
+                    "versionRange": "*"
+                }
+            }
+        ],
+        "author": "Karylle Shainne Cadalzo",
+        "peripherals": ["DMAC"],
+        "keywords": [
+            "DMAC",
+            "Harmony",
+            "MCC",
+            "Peripheral to Memory Data Transfer",
+            "Getting Started"
+        ],
+        "additionalData": {
+            "longDescription": {
+                "metaDataVersion": "1.0.0",
+                "category": "com.microchip.portal.fileRef",
+                "content": {
+                    "metaDataVersion": "1.0.0",
+                    "fileName": "./README.md",
+                    "mimeType": "text/markdown"
+                }
+            }
+        }
+    }
+}

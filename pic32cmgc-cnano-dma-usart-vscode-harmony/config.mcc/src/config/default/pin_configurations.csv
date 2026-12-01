@@ -1,0 +1,36 @@
+Pin Number,Pin ID,Custom Name,Function,Mode, Direction,Latch,Pull Up,Pull Down,Open Drain,Slew Rate Control
+1,PA00,,Available,,,,,,No,FAST
+2,PA01,,Available,,,,,,No,FAST
+3,PA02,,Available,,,,,,No,FAST
+4,PA03,,Available,,,,,,No,FAST
+5,PA04,,Available,,,,,,No,FAST
+8,PA05,,Available,,,,,,No,FAST
+9,PA06,,Available,,,,,,No,FAST
+10,PA07,,Available,,,,,,No,FAST
+11,PA08,,Available,,,,,,No,FAST
+12,PA09,,Available,,,,,,No,FAST
+13,PB00,,Available,,,,,,No,FAST
+16,PB01,,Available,,,,,,No,FAST
+17,PB02,,Available,,,,,,No,FAST
+21,PB03,,Available,,,,,,No,FAST
+22,PB04,,Available,,,,,,No,FAST
+23,PB05,,Available,,,,,,No,FAST
+24,PB06,,Available,,,,,,No,FAST
+25,PC00,,Available,,,,,,No,FAST
+26,PC01,,Available,,,,,,No,FAST
+27,PC02,,Available,,,,,,No,FAST
+28,PC03,,Available,,,,,,No,FAST
+29,PC04,USART_TX,SERCOM2_PAD0,Digital,High Impedance,n/a,No,No,No,FAST
+33,PC05,,Available,,,,,,No,FAST
+34,PC06,,Available,,,,,,No,FAST
+35,PC07,,Available,,,,,,No,FAST
+36,PC08,,Available,,,,,,No,FAST
+37,PD00,,Available,,,,,,No,FAST
+38,PD01,,Available,,,,,,No,FAST
+39,PD02,,Available,,,,,,No,FAST
+40,PD03,,Available,,,,,,No,FAST
+44,PD07,LED0,GPIO,Digital,Out,Low,,,No,FAST
+45,PD04,,Available,,,,,,No,FAST
+46,PD05,,Available,,,,,,No,FAST
+47,PD08,,Available,,,,,,No,FAST
+48,PD09,,Available,,,,,,No,FAST
